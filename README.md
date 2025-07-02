@@ -1,65 +1,24 @@
 # Student-Performance-Hub
-The Student Performance Hub (SPH) is a web-based result management system developed using PHP, MySQL, HTML, and CSS. It provides a centralized platform for managing student academic performance and streamlining result processing within educational institutions.
+This project is a complete web-based Result Management System developed using PHP, MySQL, HTML, and CSS. Includes role-based dashboards (Admin, Teacher, Student, Exam Controller) for managing exams, results, and user access. It allows educational institutions to securely manage students’ academic records.
 
-Features
-Role-Based Access Control
-Separate dashboards and permissions for Admins, Teachers, Students, and Exam Controllers.
+Features:
+Secure login for different user roles: Admin, Teacher, Student, Exam Controller
 
-Student Result Management
-Enables automated result entry, GPA calculation, grade assignments, and result status handling.
+Dashboard for each role with access-based privileges
 
-Exam and Question Management
-Allows creation, modification, and approval of exams and questions by authorized users.
+Exam creation, result calculation, and grade assignment
 
-Real-Time Performance Tracking
-Students and teachers can track academic progress through interactive dashboards and reports.
+Approval workflow for result publication
 
-Security and Access Control
-Implements secure login, session management, password hashing, and protection against SQL injection.
+Clean, user-friendly interface
 
-Centralized Administration
-Admins can manage users, subjects, exams, classes, and results from a single control panel.
+Tools Used:
+PHP (Backend)
 
-System Modules
-Admin Module
-Add and manage users (students, teachers, exam controllers)
+MySQL (Database)
 
-Configure subjects and academic classes
+HTML/CSS (Frontend)
 
-View and approve all exam results
-
-Access system settings
-
-Teacher Module
-View assigned classes and students
-
-Input and update student marks
-
-Monitor student progress
-
-Exam Controller Module
-Create and manage exams
-
-Add and modify exam questions
-
-Review and approve results for publication
-
-Student Module
-View personal exam results
-
-Track academic progress
-
-Attempt online exams (if applicable)
-
-Technologies Used
-Frontend: HTML5, CSS3
-
-Backend: PHP
-
-Database: MySQL
-
-Development Stack: XAMPP (Apache, MySQL, PHP)
-
-Tools: Visual Studio Code, phpMyAdmin
+XAMPP for local testing
 
 This project was developed as part of my Bachelor's in Computer Science at the University of Management and Technology (UMT).
