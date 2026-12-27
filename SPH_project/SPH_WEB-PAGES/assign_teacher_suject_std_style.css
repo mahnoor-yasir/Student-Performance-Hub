@@ -1,0 +1,90 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #f3e77b, #f1d94c);
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+.container {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    padding: 40px;
+    max-width: 850px;
+    margin: auto;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    color: #2e7d32;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2 {
+    color: #388e3c;
+    font-size: 1.5em;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #c8e6c9;
+    padding-bottom: 6px;
+}
+
+.message {
+    padding: 15px;
+    background-color: #e8f5e9;
+    border: 1px solid #66bb6a;
+    color: #2e7d32;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-size: 1.1em;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: #f1f8e9;
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    border-left: 5px solid #aed581;
+    border-radius: 6px;
+    font-size: 1.05em;
+    transition: background 0.3s ease;
+}
+
+ul li:hover {
+    background-color: #e0f2f1;
+}
+
+a.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #43a047;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 25px;
+}
+
+a.btn:hover {
+    background: #2e7d32;
+    transform: scale(1.05);
+}

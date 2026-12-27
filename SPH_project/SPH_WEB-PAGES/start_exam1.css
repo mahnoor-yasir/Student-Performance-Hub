@@ -1,0 +1,115 @@
+/* start_exam.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #b2ebf2);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #00796b;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.question {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.question h3 {
+    font-size: 20px;
+    color: #00695c;
+    margin-bottom: 10px;
+}
+
+.option {
+    margin: 8px 0;
+}
+
+.option label {
+    font-size: 16px;
+    display: inline-block;
+    background-color: #e0f2f1;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.option input[type="radio"] {
+    margin-right: 8px;
+}
+
+.option label:hover {
+    background-color: #b2dfdb;
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+}
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background-color: #009688;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 30px;
+}
+
+.submit-btn:hover {
+    background-color: #00796b;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.exam-error {
+    color: red;
+    background-color: #f59999;
+    border: 1px solid red;
+    padding: 10px;
+    margin: 20px auto;
+    width: fit-content;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(223, 18, 18, 0.2);
+}
+

@@ -1,0 +1,126 @@
+/* create_exam_style.css - Final Elegant Styling */
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(15px);
+    width: 100%;
+    max-width: 520px;
+    padding: 45px;
+    border-radius: 22px;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+    animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+    font-size: 15px;
+}
+
+form input[type="text"],
+form input[type="date"],
+form select {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 12px;
+    background: #fefefe;
+    font-size: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(252, 182, 159, 0.3);
+    background: #fffefc;
+}
+
+input[type="submit"] {
+    width: 100%;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #ff6a4d, #ffa66c);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 126, 95, 0.25);
+}
+
+a {
+    display: block;
+    margin-top: 28px;
+    text-align: center;
+    color: #ff6a4d;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #d94e35;
+    text-decoration: underline;
+}
+
+.message {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.message.success {
+    background-color: #e6ffec;
+    color: #248232;
+}
+
+.message.error {
+    background-color: #ffe3e1;
+    color: #c43d3d;
+}
